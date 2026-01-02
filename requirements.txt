@@ -1,0 +1,16 @@
+# Secure File Transfer Application - Requirements
+# Python 3.7 or higher required
+
+# Cryptography library for AES encryption/decryption
+cryptography>=41.0.0
+
+# Note: tkinter comes pre-installed with Python
+# If you encounter tkinter issues, install it using:
+# - Ubuntu/Debian: sudo apt-get install python3-tk
+# - macOS: Already included with Python
+# - Windows: Already included with Python
+
+# socket module: Built-in (no installation needed)
+# hashlib module: Built-in (no installation needed)
+# threading module: Built-in (no installation needed)
+# os module: Built-in (no installation needed)
